@@ -2,6 +2,12 @@
 
 This folder contains the trained model weights, sample test data, and inference scripts for reviewing the models used in our manuscript (*Regional estimation of mean canopy-row width in densely planted jujube orchards using unmanned aerial vehicle-derived geometric references and Sentinel-2 imagery*).
 
+## Download
+
+Because the PyTorch checkpoints exceed GitHub's standard web upload limit, the complete runnable package (model weights, sample test data, scripts, and example outputs) is provided under **[Releases (v1.0)](https://github.com/gao190908-source/jujube-mcrw-models/releases/tag/v1.0)**.
+
+Download and unzip `jujube.mcrw.models.zip`, then enter the extracted `jujube_mcrw_models` folder to run the test scripts below.
+
 ## Files
 
 - `weights/`
